@@ -1,5 +1,5 @@
 {
-  "title": "DEPLOY-PACK",
+  "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Deploy Pack",
   "upload_type": "software",
   "description": "Local repository validation tooling and architecture for evidence-bound deployment packages. No deployment runtime, device qualification or release is declared.",
   "creators": [
