@@ -20,6 +20,7 @@ DEPLOY-PACK — repository governance and provenance
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/deploy-pack)](https://api.reuse.software/info/github.com/anulum/deploy-pack)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17702/badge)](https://www.bestpractices.dev/projects/17702)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24993421.svg)](https://doi.org/10.5281/zenodo.24993421)
 
 DEPLOY-PACK defines a boundary for evidence-bound neuromorphic deployment packages and explicit per-unit operation contracts. The current implementation provides repository validation tooling. Package composition, domain verification, installation, update and rollback remain planned; no deployment runtime or qualified device capability is installed.
 
@@ -52,7 +53,7 @@ The design acknowledges existing update frameworks such as [RAUC](https://rauc.i
 
 ## Licence and contact
 
-AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment, release, badge, DOI or certification is asserted by this local source tree.
+AGPL-3.0-or-later applies; see [LICENSE](LICENSE) and [NOTICE](NOTICE.md). Commercial licensing is available through [ANULUM](https://www.anulum.li), protoscience@anulum.li. No hosted repository, deployment or certification is asserted by this local source tree.
 
 <!-- standards:start -->
 <!-- tier0v2:hand-written pending-regeneration -->
