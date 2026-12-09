@@ -17,7 +17,7 @@ from deploy_validation.inputs import read_file, read_json
 from deploy_validation.report import Finding, Refusal, Report
 from deploy_validation.yaml_input import read_yaml
 
-POLICY_SHA256 = "67da5190aef95df55d48b41719a1081387edb16a42e917b2f4bb4c25b9a593ec"
+POLICY_SHA256 = "73ba3e60655372b79a1b4a474c29757ec0669a4f587ff1f4c718f609a0155624"
 
 
 def _mapping(value: object) -> dict[str, object]:
