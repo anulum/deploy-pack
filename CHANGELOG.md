@@ -35,3 +35,4 @@ DEPLOY-PACK — repository governance and provenance
 - The README, PRACTICES.md and COMPLIANCE.md state that the author reviews every change; they no longer promise an independent reader.
 - The not-found page of the documentation site finds its style, logo and links, the site map lists the pages, and no font is loaded from Google.
 - The source check accepts a notice whose end year is any year from 2026 to the current one, in UTC.
+- `repository-domain.json` and its schema no longer have the field `validation_profile`. It named a document that is not published, so no reader could check it. A descriptor that still carries the field is refused.

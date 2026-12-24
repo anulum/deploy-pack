@@ -17,7 +17,7 @@ from deploy_validation.inputs import read_file, read_json
 from deploy_validation.report import Finding, Refusal, Report
 
 # Reviewed independently of the descriptor. Policy updates require code review.
-SCHEMA_SHA256 = "07d4ec7a4fa07710c5fca407725f208af90ade1589b204f1aeac6b4d0b270205"
+SCHEMA_SHA256 = "0fd69b074ee413cf280b305ffe5c438b879b078738bdf32ca10e672e2af4cb59"
 SCHEMA_PATH = "schemas/repository-domain.schema.json"
 METADATA_PATH = "repository-domain.json"
 
