@@ -34,3 +34,4 @@ DEPLOY-PACK — repository governance and provenance
 - The dependency check refuses a release file for another platform than the receipt records. The lock keeps the hashes of every platform.
 - The README, PRACTICES.md and COMPLIANCE.md state that the author reviews every change; they no longer promise an independent reader.
 - The not-found page of the documentation site finds its style, logo and links, the site map lists the pages, and no font is loaded from Google.
+- The source check accepts a notice whose end year is any year from 2026 to the current one, in UTC.
