@@ -16,7 +16,7 @@ from typing import cast
 from deploy_validation.inputs import read_file, read_json
 from deploy_validation.report import Finding, Refusal
 
-MAKEFILE_SHA256 = "6ec851cc8c1e4f10e44210f49d3f80de112480ee9d7f22d4f741f41dce1d3c2a"
+MAKEFILE_SHA256 = "99a65880ecd5502acd8bfcec042f5cf0c50cd2b9ee161da8192fa3c2c029af09"
 PROVENANCE_SHA256 = "e24138106a758ae84c2ddb6a9f7a737bca459dce8681d1c76a3e4cbea5a554d1"
 
 
